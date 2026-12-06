@@ -36,7 +36,7 @@ make bench
 
 server running on [localhost:8000](http://localhost:8000) ```http://localhost:8000```
 
-swagger ui running on [localhost:80](http://localhost:80) ```http://localhost:80```
+swagger ui running on [localhost:80](http:
 
 ## Use cases 
 - Get the user's current balance.
